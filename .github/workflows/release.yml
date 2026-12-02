@@ -1,0 +1,38 @@
+name: Release Windows x64
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install MinGW-w64
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends gcc-mingw-w64-x86-64
+
+      - name: Build Windows x64 executable
+        run: |
+          cmake -S . -B build-win64 \
+            -DCMAKE_TOOLCHAIN_FILE=cmake/windows-x64.cmake \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DBUILD_TESTING=OFF
+          cmake --build build-win64 --target chimeloop --parallel
+
+      - name: Strip executable
+        run: x86_64-w64-mingw32-strip --strip-all build-win64/chimeloop.exe
+
+      - name: Publish executable to GitHub Releases
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        with:
+          files: build-win64/chimeloop.exe
+          fail_on_unmatched_files: true
