@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>Давтагдсан цагийн сануулагчийг төлөвлөж, сануулагч бүрийн хугацаа дуусахад таны сонгосон аудиог тоглуулна.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Цагийн сануулагчийн тухай</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>Нэмэх</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Аудио файлууд (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV файлууд (*.wav)|*.wav|MP3 файлууд (*.mp3)|*.mp3|AAC/M4A файлууд (*.aac;*.m4a)|*.aac;*.m4a|FLAC файлууд (*.flac)|*.flac|Бүх файлууд (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>Аудио файл</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>Ямар ч аудио файл тохируулаагүй байна.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>Үзэх...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Цуцлах</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Windows Media Player-ийн жишээг үүсгэх боломжгүй.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>Бүртгэлийн түлхүүрийг үүсгэх боломжгүй байна.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>Бүртгэлийн дэд түлхүүрийг үүсгэх боломжгүй байна.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>Өгөгдмөл нэр</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>Ижил үйл явдал аль хэдийн тоглуулах дараалалд байна.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Алдаа</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>Интервал</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Хэл</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>Жагсаалт дүүрэн байна. Өөр зүйл нэмэх боломжгүй.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Жагсаалтыг Windows бүртгэлээс ачаалж чадсангүй.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>тухай (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>Нэмэх (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>Устгах (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>Гарах (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>Засварлах (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>Зогс (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>Засварлах</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Нэр</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>Тоглуулах алдаа</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Аудио файлыг тоглуулах боломжгүй:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>Тоглогчийн шинж чанарыг унших боломжгүй: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Жагсаалтыг Windows бүртгэлтэй синк хийж чадсангүй.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>Аудио тоглуулж эхлэх боломжгүй. Файлыг Windows Media Player тоглуулах боломжтой эсэхийг шалгаарай.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>Аппликешныг эхлүүлж чадсангүй. Алдааг дараах хаягаар бичсэн:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>Эхлэх цаг</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Гарах</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>Үзүүлэх</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>Зөвхөн WAV, MP3, AAC, M4A эсвэл FLAC файлуудыг дэмждэг.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>Анхаар</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player байхгүй байна. Windows Media Player-г идэвхжүүлж эсвэл суулгаад дараа нь энэ програмыг дахин эхлүүлнэ үү.</value>
+  </data>
+</root>

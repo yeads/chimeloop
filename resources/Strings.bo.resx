@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>དུས་ཚོད་དྲན་སྐུལ་ཡང་ཡང་བྱེད་པའི་དུས་ཚོད་གཏན་འཁེལ་བྱེད་པ་དང་དྲན་སྐུལ་རེ་རེ་དུས་ཚོད་སླེབས་སྐབས་ཁྱེད་ཀྱིས་འདེམས་པའི་སྒྲ་དེ་གཏོང་བ་རེད།</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>དུས་ཚོད་དྲན་སྐུལ་གྱི་སྐོར།</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>སྣོན་པ</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>སྒྲ་ཡིག་ཡིག་ཆ། (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAVཡིག་ཆ། (*.wav)|*.wav|MP3ཡིག་ཆ། (*.mp3)|*.mp3|AAC/M4Aཡིག་ཆ། (*.aac;*.m4a)|*.aac;*.m4a|FLACཡིག་ཆ། (*.flac)|*.flac|ཡིག་ཆ་ཚང་མ། (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>སྒྲ་ཡིག་ཡིག་ཆ།</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>སྒྲ་ཡིག་ཆ་སྒྲིག་མེད།</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>དྲ་བཤེར་བྱེད་པ།</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>འདོར་བ</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>ཝིན་ཌོ་བརྡ་འཕྲིན་གཏོང་ཆས་ཀྱི་དཔེ་མཚོན་གསར་འཛུགས་བྱེད་མི་ཐུབ།</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>ཐོ་འགོད་ལྡེ་མིག་གསར་བཟོ་བྱེད་མི་ཐུབ།</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>ཐོ་འགོད་ཡན་ལག་ལྡེ་མིག་གསར་འཛུགས་བྱེད་མི་ཐུབ།</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>སྔོན་སྒྲིག་མིང་།</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>བྱུང་རིམ་གཅིག་པ་དེ་སྔོན་ནས་བསྐྱར་གཏོང་བང་རིམ་ནང་དུ་ཡོད།</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>ནོར་འཁྲུལ</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>བར་མཚམས།</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>སྐད་ཡིག</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>ཐོ་གཞུང་ཆ་ཚང་རེད། རྣམ་གྲངས་གཞན་ཁ་སྣོན་བྱེད་མི་ཐུབ།</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>ཝིན་ཌོ་ཐོ་འགོད་ནས་ཐོ་གཞུང་འཇུག་མ་ཐུབ།&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>ཉེ་སྐོར་དུ (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>སྣོན་པ (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>སུབ་པ (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>ཐོན་སྒོ (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>རྩོམ་སྒྲིག (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>མཚམས་བཞག་པ (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>རྩོམ་སྒྲིག</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>མིང</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>ཆོག</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>བསྐྱར་གཏོང་ནོར་འཁྲུལ།</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>སྒྲ་ཡིག་ཆ་གཏོང་མི་ཐུབ།&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>གླུ་གཞས་གཏོང་མཁན་གྱི་རྒྱུ་ནོར་ཀློག་མི་ཐུབ། {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>ཐོ་གཞུང་དེ་ཝིན་ཌོ་ཐོ་འགོད་ལ་མཉམ་སྒྲིག་མ་ཐུབ།&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>སྒྲ་དབྱངས་གཏོང་འགོ་འཛུགས་མི་ཐུབ། ཡིག་ཆ་དེ་ཝིན་ཌོ་བརྡ་འཕྲིན་གཏོང་ཆས་ཀྱིས་གཏོང་ཐུབ་པར་ངེས་གཏན་བཟོས།</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>མཉེན་ཆས་འགོ་འཛུགས་མ་ཐུབ། ནོར་འཁྲུལ་འདི་ལ་བྲིས་ཡོད།&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>འགོ་ཚུགས་དུས་ཚོད།</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>ཐོན་སྒོ</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>མངོན་སྟོན</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>WAV, MP3, AAC, M4A, ཡང་ན་ FLAC ཡིག་ཆ་ཁོ་ན་རྒྱབ་སྐྱོར་བྱེད་ཀྱི་ཡོད།</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>དོ་སྣང</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>ཝིན་ཌོ་སྨྱན་བྱད་གཏོང་ཆས་མེད་པ་རེད། ཝིན་ཌོ་བརྡ་འཕྲིན་གཏོང་ཆས་ལྕོགས་ཅན་བཟོས་པའམ་ཡང་ན་སྒྲིག་འཇུག་བྱས་རྗེས་མཉེན་ཆས་འདི་ཡང་བསྐྱར་འགོ་འཛུགས།</value>
+  </data>
+</root>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>Nag-iskedyul ng mga paulit-ulit na paalala sa oras at pinapatugtog ang iyong napiling audio kapag nakatakda ang bawat paalala.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Tungkol sa Time Reminder</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>Idagdag</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Mga audio file (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV file (*.wav)|*.wav|MP3 file (*.mp3)|*.mp3|AAC/M4A file (*.aac;*.m4a)|*.aac;*.m4a|FLAC file (*.flac)|*.flac|Lahat ng mga file (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>Audio file</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>Walang nakatakdang audio file.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>Mag-browse...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Kanselahin</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Hindi magawa ang instance ng Windows Media Player.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>Hindi magawa ang registry key.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>Hindi magawa ang registry subkey.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>Default na pangalan</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>Ang parehong kaganapan ay nasa queue ng playback.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>Pagitan</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Wika</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>Puno na ang listahan. Wala nang maidaragdag na mga item.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Nabigong i-load ang listahan mula sa Windows registry.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>Tungkol sa (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>Idagdag (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>Tanggalin (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>Lumabas (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>I-edit (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>Tumigil ka (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>I-edit</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Pangalan</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>Error sa pag-playback</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Hindi ma-play ang audio file:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>Hindi mabasa ang property ng player: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Nabigong i-sync ang listahan sa Windows registry.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>Hindi masimulan ang pag-playback ng audio. Siguraduhin na ang file ay maaaring i-play ng Windows Media Player.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>Nabigong magsimula ang application. Ang error ay isinulat sa:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>Oras ng pagsisimula</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Lumabas</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>Ipakita</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>Tanging WAV, MP3, AAC, M4A, o FLAC file ang sinusuportahan.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>Pansinin</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Hindi available ang Windows Media Player. Paganahin o i-install ang Windows Media Player, pagkatapos ay simulan muli ang application na ito.</value>
+  </data>
+</root>

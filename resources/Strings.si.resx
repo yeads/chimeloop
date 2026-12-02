@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>පුනරාවර්තන කාල මතක් කිරීම් උපලේඛනගත කර එක් එක් මතක් කිරීම් නියමිත විට ඔබ තෝරාගත් ශ්‍රව්‍ය වාදනය කරයි.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>කාලය මතක් කිරීම ගැන</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>එකතු කරන්න</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>ශ්රව්ය ගොනු (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV ගොනු (*.wav)|*.wav|MP3 ගොනු (*.mp3)|*.mp3|AAC/M4A ගොනු (*.aac;*.m4a)|*.aac;*.m4a|FLAC ගොනු (*.flac)|*.flac|සියලුම ගොනු (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>ශ්රව්ය ගොනුව</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>ශ්‍රව්‍ය ගොනුවක් සකසා නැත.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>බ්‍රවුස් කරන්න...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>අවලංගු කරන්න</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>වින්ඩෝස් මීඩියා ප්ලේයර් නිදර්ශනය තැනීමට නොහැක.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>රෙජිස්ට්‍රි යතුර සෑදීමට නොහැක.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>රෙජිස්ට්‍රි උප යතුර සෑදීමට නොහැක.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>පෙරනිමි නම</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>එම සිදුවීම දැනටමත් පසුධාවන පෝලිමේ ඇත.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>දෝෂයකි</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>අන්තරය</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>භාෂාව</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>ලැයිස්තුව සම්පූර්ණයි. තවත් අයිතම එකතු කළ නොහැක.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>වින්ඩෝස් රෙජිස්ට්රි වෙතින් ලැයිස්තුව පූරණය කිරීමට අසමත් විය.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>ගැන (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>එකතු කරන්න (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>මකන්න (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>පිටවෙන්න (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>සංස්කරණය කරන්න (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>නවත්වන්න (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>සංස්කරණය කරන්න</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>නම</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>හරි</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>පසුධාවන දෝෂයකි</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>ශ්‍රව්‍ය ගොනුව වාදනය කළ නොහැක:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>ක්‍රීඩක දේපල කියවීමට නොහැක: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>ලැයිස්තුව වින්ඩෝස් රෙජිස්ට්රි වෙත සමමුහුර්ත කිරීමට අසමත් විය.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>ශ්‍රව්‍ය නැවත ධාවනය ආරම්භ කළ නොහැක. Windows Media Player මඟින් ගොනුව ධාවනය කළ හැකි බවට වග බලා ගන්න.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>යෙදුම ආරම්භ කිරීමට අසමත් විය. දෝෂය ලියා ඇත්තේ:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>ආරම්භක වේලාව</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>පිටවෙන්න</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>පෙන්වන්න</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>WAV, MP3, AAC, M4A, හෝ FLAC ගොනු පමණක් සහය දක්වයි.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>දැනුම්දීම</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player නොමැත. Windows Media Player සබල කරන්න හෝ ස්ථාපනය කරන්න, ඉන්පසු මෙම යෙදුම නැවත ආරම්භ කරන්න.</value>
+  </data>
+</root>

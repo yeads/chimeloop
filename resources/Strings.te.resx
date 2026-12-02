@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>కాపీరైట్ (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>సంప్రదింపు: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>పునరావృతమయ్యే సమయ రిమైండర్లను షెడ్యూల్ చేసి, ప్రతి రిమైండర్ సమయం వచ్చినప్పుడు మీరు ఎంచుకున్న ఆడియోను ప్లే చేస్తుంది.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Time Reminder గురించి</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>స్టూడియో: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>జోడించు</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>ఆడియో ఫైళ్లు (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV ఫైళ్లు (*.wav)|*.wav|MP3 ఫైళ్లు (*.mp3)|*.mp3|AAC/M4A ఫైళ్లు (*.aac;*.m4a)|*.aac;*.m4a|FLAC ఫైళ్లు (*.flac)|*.flac|అన్ని ఫైళ్లు (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>ఆడియో ఫైల్</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>ఏ ఆడియో ఫైల్ సెట్ చేయబడలేదు.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>బ్రౌజ్...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>రద్దు</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Windows Media Player instance సృష్టించలేకపోయింది.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>registry key సృష్టించలేకపోయింది.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>registry subkey సృష్టించలేకపోయింది.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>డిఫాల్ట్ పేరు</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>అదే ఈవెంట్ ఇప్పటికే ప్లేబ్యాక్ క్యూలో ఉంది.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>లోపం</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>విరామం</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>భాష</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>జాబితా నిండింది. మరిన్ని అంశాలు జోడించలేరు.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Windows registry నుండి జాబితాను లోడ్ చేయలేకపోయింది.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>గురించి (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>జోడించు (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>తొలగించు (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>నిష్క్రమించు (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>సవరించు (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>ఆపు (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>సవరించు</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>పేరు</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>సరే</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>ప్లేబ్యాక్ లోపం</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>ఆడియో ఫైల్ ప్లే చేయలేకపోయింది:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>player property చదవలేకపోయింది: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>జాబితాను Windows registry కు sync చేయలేకపోయింది.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>ఆడియో ప్లేబ్యాక్ ప్రారంభించలేకపోయింది. ఫైల్ Windows Media Player లో ప్లే అవుతుందో చూసుకోండి.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>అనువర్తనం ప్రారంభం కాలేదు. లోపం ఇక్కడ రాయబడింది:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>ప్రారంభ సమయం</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>నిష్క్రమించు</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>చూపించు</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>WAV, MP3, AAC, M4A లేదా FLAC ఫైళ్లు మాత్రమే మద్దతు ఇస్తాయి.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>గమనిక</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player అందుబాటులో లేదు. Windows Media Player ను ప్రారంభించండి లేదా ఇన్‌స్టాల్ చేయండి, ఆపై ఈ అనువర్తనాన్ని మళ్లీ ప్రారంభించండి.</value>
+  </data>
+</root>

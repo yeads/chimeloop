@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>Yn amserlennu atgoffwyr amser dro ar ôl tro ac yn chwarae'r sain a ddewiswyd gennych pan fydd pob nodyn atgoffa yn ddyledus.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Am Adgof Amser</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>Ychwanegu</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Ffeiliau sain (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|Ffeiliau WAV (*.wav)|*.wav|Ffeiliau MP3 (*.mp3)|*.mp3|Ffeiliau AAC/M4A (*.aac;*.m4a)|*.aac;*.m4a|Ffeiliau FLAC (*.flac)|*.flac|Pob ffeil (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>Ffeil sain</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>Nid oes ffeil sain wedi'i gosod.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>Pori...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Canslo</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Methu creu enghraifft Windows Media Player.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>Methu creu allwedd y gofrestrfa.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>Methu creu'r subkey registry.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>Enw rhagosodedig</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>Mae'r un digwyddiad eisoes yn y ciw chwarae.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Gwall</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>Cyfwng</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Iaith</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>Mae'r rhestr yn llawn. Ni ellir ychwanegu mwy o eitemau.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Wedi methu llwytho'r rhestr o gofrestrfa Windows.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>Ynghylch (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>Ychwanegu (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>Dileu (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>Ymadael (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>Golygu (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>Stopio (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>Golygu</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Enw</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>iawn</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>Gwall chwarae</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Methu chwarae'r ffeil sain:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>Methu darllen priodwedd y chwaraewr: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Wedi methu cysoni'r rhestr i gofrestrfa Windows.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>Methu dechrau chwarae sain. Gwnewch yn siŵr bod y ffeil yn cael ei chwarae gan Windows Media Player.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>Methodd y cais â dechrau. Ysgrifennwyd y gwall at:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>Amser cychwyn</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Ymadael</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>Sioe</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>Dim ond ffeiliau WAV, MP3, AAC, M4A, neu FLAC sy'n cael eu cefnogi.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>Hysbysiad</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Nid yw Windows Media Player ar gael. Galluogi neu osod Windows Media Player, yna dechreuwch y cais hwn eto.</value>
+  </data>
+</root>

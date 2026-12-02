@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>Şedullar gaýta-gaýta ýatlatmalary gaýtalap, her ýatlatma gerek bolanda, saýlanan sesini çalýar.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Wagtyň geçmegi bilen</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>Ekle</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Sesli faýllar (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV faýllar (*.wav)|*.wav|MP3 faýllary (*.mp3)|*.mp3|AAC/M4A faýllary (*.aac;*.m4a)|*.aac;*.m4a|FLAC faýllar (*.flac)|*.flac|Ehli Faýllar (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>Ses faýly</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>Hiç bir ses faýly goýulmady.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>Browse...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Bes et...</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Windows Media Player mysalyny döretmek mümkin däl.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>Giriş açaryny döretmek mümkin däl.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>Subkey registryny döretmek mümkin däl.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>Öňki at</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>Şol waka eýýäm oýun serişdesinde.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Hata</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>Wagt</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Dil</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>Bu listä doly. Bu soraglaryň jogabyny tapyp bolmaýar.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Sanawy Windows reýestrinden ýükläp bolmady.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>_Barada (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>Ekle (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>Poz (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>Çyk (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>Edit (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>_Dur (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Ady</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>Böldi</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>Oynatma ýalňyşlygy</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Ses faýlyny oýnadyp bolmady:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>Oýunçynyň mülkiýetini okap bolmady: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Bu listany Windows registry bilen deňeşdirip bolmady.&#xD;&#xA;&#xD;&#xA;  DOTMERFTOKEN {0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>Saýlan sesleri gaýtaryp başlamak mümkin däl. Faýlyň Windows Media Player bilen oýnap biljekdigine göz ýetir.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>Eger siz başlamak islemeýän bolsaňyz, onda siz hem başlaň. Hata:&#xD;&#xA;{0}&#xD;&#xA;DOTMERFTOKEN {1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>Başlangyş wagty</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Çyk</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>Göster</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>Diňe WAV, mp3, AAC, M4A ýa-da FLAC faýllary goldalýar.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>Ýadyňyzdamy</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player ýok. Windows Media Player-i açyň ýa-da goýuň, soňra bu programy ýene-de başlaň.</value>
+  </data>
+</root>

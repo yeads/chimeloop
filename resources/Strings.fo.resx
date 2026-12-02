@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>Skrásetingar endurtaka tíðarminningar og spæla tína valdu ljóð, tá ið hvør áminning er skylda.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Minst til tíðina</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>Legg afturat</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Ljóðfílar (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV fílur (*.wav)|*.wav|MP3 fílur (*.mp3)|*.mp3|AAC/M4A fílur (*.aac;*.m4a)|*.aac;*.m4a|FLAC fílur (*.flac)|*.flac|disc (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>Ljóðfíla</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>Eingin ljóðfíla er settur.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>Kaga</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Avlýs</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Tað er ikki møguligt at skapa Windows Media Player tilburð.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>Tað ber ikki til at skapa skrásetingarklukkuna.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>Tað er ikki møguligt at gera subkey til skrásetingina.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>Falsnavn</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>Sama hendingin er longu í leikleiðini.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Feilur</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>Avgangur</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Mál</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>Listan er fullur. Tað ber ikki til at leggja fleiri lutir afturat.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Miseydnaðist at lata listan úr Windows-registri.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>Um (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>Legg afturat (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>Strika (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>Útgangur (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>Rætta (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>Avlýsing (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>Rætta</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Navn</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>Spæl aftur feilur</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Ikki møguligt at spæla ljóðfílin:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>Ikki møguligt at lesa leikarareglur: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Miseydnaðist at synkronisera listan til Windows-registrið.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>Kann ikki byrja at spæla ljóð aftur. Tryggja tær, at skrásetingin kann lesast av Windows Media Player.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>Tað var ikki møguligt at byrja við umsóknini. Málið er skrivað til:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>Byrja tíð</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Útgangur</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>Vís</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>Tað eru bert WAV, MP3, AAC, M4A ella FLAC-fílar, sum verða stuðlaðir.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>Gev gætur:</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player er ikki tøkt. Til ber at seta Windows Media Player í verk ella seta tað í verk, og so byrjar hetta forritið aftur.</value>
+  </data>
+</root>

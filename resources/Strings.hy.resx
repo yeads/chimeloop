@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>Պլանավորում է կրկնվող ժամանակի հիշեցումներ և նվագարկում է ձեր ընտրած աուդիոը, երբ յուրաքանչյուր հիշեցում ավարտված է:</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Ժամանակի հիշեցման մասին</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>Ավելացնել</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Աուդիո ֆայլեր (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV ֆայլեր (*.wav)|*.wav|MP3 ֆայլեր (*.mp3)|*.mp3|AAC/M4A ֆայլեր (*.aac;*.m4a)|*.aac;*.m4a|FLAC ֆայլեր (*.flac)|*.flac|Բոլոր ֆայլերը (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>Աուդիո ֆայլ</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>Աուդիո ֆայլ չի դրված:</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>Թերթիր...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Չեղարկել</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Հնարավոր չէ ստեղծել Windows Media Player-ի օրինակը:</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>Չհաջողվեց ստեղծել ռեեստրի բանալին:</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>Չհաջողվեց ստեղծել ռեեստրի ենթաբանալին:</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>Կանխադրված անուն</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>Նույն իրադարձությունն արդեն նվագարկման հերթում է:</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Սխալ</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>Ինտերվալ</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Լեզու</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>Ցուցակը լիքն է։ Այլևս տարրեր չեն կարող ավելացվել:</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Չհաջողվեց բեռնել ցուցակը Windows ռեեստրից:&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>Մոտ (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>Ավելացնել (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>Ջնջել (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>Ելք (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>Խմբագրել (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>Դադարեցրեք (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>Խմբագրել</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Անուն</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>Լավ</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>Նվագարկման սխալ</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Հնարավոր չէ նվագարկել աուդիո ֆայլը՝&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>Հնարավոր չէ կարդալ խաղացողի հատկությունը՝ {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Չհաջողվեց համաժամացնել ցուցակը Windows ռեեստրի հետ:&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>Հնարավոր չէ սկսել աուդիո նվագարկումը: Համոզվեք, որ ֆայլը կարող է նվագարկվել Windows Media Player-ով:</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>Հավելվածը չհաջողվեց սկսել: Սխալը գրվել է՝&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>Մեկնարկի ժամանակը</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Ելք</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>Ցույց տալ</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>Աջակցվում են միայն WAV, MP3, AAC, M4A կամ FLAC ֆայլերը:</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>Ծանուցում</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player-ը հասանելի չէ: Միացրեք կամ տեղադրեք Windows Media Player-ը, այնուհետև նորից գործարկեք այս հավելվածը:</value>
+  </data>
+</root>

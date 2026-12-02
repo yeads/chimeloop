@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>Zakazuje ponovljene podsetnike za vreme i reprodukuje izabrani zvuk kada svaki podsetnik dospeva.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Podsetnik o vremenu</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>Dodaj</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Audio datoteke (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV datoteke (*.wav)|*.wav|MP3 datoteke (*.mp3)|*.mp3|AAC/m4A datoteke (*.aac;*.m4a)|*.aac;*.m4a|FLAC datoteke (*.flac)|*.flac|Svi fajlovi (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>Audio datoteka</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>Nije podešena nijedna audio datoteka.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>Прегледај...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Otkaži</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Nije moguće kreirati instancu Windows Media Player-a.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>Nije moguće kreirati ključ registra.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>Nije moguće kreirati podključ registra.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>Подразум› ијевано име корисника</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>Isti događaj je već u redu za reprodukciju.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>Interval</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Језик</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>Lista je puna. Nije moguće dodati više stavki.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Učitavanje liste iz Windows registra nije uspelo.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>O studiji (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>Dodaj (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>Brisanje (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>Izlaz (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>Izmeni (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>Zaustavljanje (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>Izmeni</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Ime</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>Greška pri reprodukciji</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Nije moguće reprodukovati audio datoteku:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>Nije moguće pročitati svojstvo plejera: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Sinhronizacija liste sa Windows registrom nije uspela.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>Nije moguće pokrenuti reprodukciju zvuka. Proverite da li Windows Media Player može da reprodukuje datoteku.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>Pokretanje aplikacije nije uspelo. Greška je napisana na:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>Vreme početka</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Izlaz</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>PRIKAŽI</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>Podržane su samo WAV, MP3, AAC, m4A ili FLAC datoteke.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>Obaveštenje</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player nije dostupan. Omogućite ili instalirajte Windows Media Player, a zatim ponovo pokrenite ovu aplikaciju.</value>
+  </data>
+</root>

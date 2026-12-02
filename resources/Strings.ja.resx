@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 Your Company</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>連絡先: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>繰り返しの時刻リマインダーを設定し、各リマインダーの時刻になると選択した音声を再生します。</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>タイムリマインダーについて</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>スタジオ: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>オーディオ ファイル (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV ファイル (*.wav)|*.wav|MP3 ファイル (*.mp3)|*.mp3|AAC/M4A ファイル (*.aac;*.m4a)|*.aac;*.m4a|FLAC ファイル (*.flac)|*.flac|すべてのファイル (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>オーディオ ファイル</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>オーディオ ファイルが設定されていません。</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>参照...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Windows Media Player を作成できません。</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>レジストリ キーを作成できません。</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>レジストリ サブキーを作成できません。</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>既定の名前</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>同じイベントは既に再生キューにあります。</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>エラー</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>間隔</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>リストがいっぱいです。これ以上追加できません。</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Windows レジストリからリストを読み込めませんでした。&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>バージョン情報(&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>追加(&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>削除(&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>終了(&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>編集(&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>停止(&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>編集</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>名前</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>再生エラー</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>オーディオ ファイルを再生できません:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>プレーヤー プロパティを読み取れません: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Windows レジストリへリストを同期できませんでした。&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>オーディオ再生を開始できません。Windows Media Player で再生できるファイルか確認してください。</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>アプリケーションを起動できませんでした。エラーは次に書き込まれました:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>開始時刻</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>終了</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>表示</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>WAV、MP3、AAC、M4A、FLAC ファイルのみ対応しています。</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player を利用できません。Windows Media Player を有効化またはインストールしてから、このアプリケーションを再起動してください。</value>
+  </data>
+</root>

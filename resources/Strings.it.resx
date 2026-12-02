@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 Your Company</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contatto: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>Pianifica promemoria temporali ripetuti e riproduce l'audio selezionato quando ogni promemoria scade.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Informazioni su Promemoria orario</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>Aggiungi</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Audio files (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV files (*.wav)|*.wav|MP3 files (*.mp3)|*.mp3|AAC/M4A files (*.aac;*.m4a)|*.aac;*.m4a|FLAC files (*.flac)|*.flac|All files (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>File audio</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>Nessun file audio impostato.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>Sfoglia...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Annulla</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Impossibile creare l'istanza di Windows Media Player.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>Impossibile creare la chiave del Registro di sistema.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>Impossibile creare la sottochiave del Registro di sistema.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>Nome predefinito</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>Lo stesso evento e gia nella coda di riproduzione.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Errore</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>Intervallo</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Lingua</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>L'elenco e pieno. Non e possibile aggiungere altri elementi.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Impossibile caricare l'elenco dal Registro di Windows.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>Informazioni (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>Aggiungi (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>Elimina (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>Esci (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>Modifica (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>Stop (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>Modifica</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Nome</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>Errore di riproduzione</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Impossibile riprodurre il file audio:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>Impossibile leggere la proprieta del lettore: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Impossibile sincronizzare l'elenco con il Registro di Windows.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>Impossibile avviare la riproduzione audio. Assicurarsi che il file possa essere riprodotto da Windows Media Player.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>Impossibile avviare l'applicazione. L'errore e stato scritto in:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>Ora di inizio</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Esci</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>Mostra</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>Sono supportati solo file WAV, MP3, AAC, M4A o FLAC.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>Avviso</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player non è disponibile. Abilita o installa Windows Media Player, quindi avvia di nuovo l'applicazione.</value>
+  </data>
+</root>

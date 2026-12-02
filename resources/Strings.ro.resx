@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>Programează mementouri repetate de timp și redă sunetul selectat atunci când fiecare memento este scadent.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Despre Memento de timp</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>Adăugați</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Fișiere audio (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|Fișiere WAV (*.wav)|*.wav|Fișiere MP3 (*.mp3)|*.mp3|fișiere AAC/M4A (*.aac;*.m4a)|*.aac;*.m4a|fișiere FLAC (*.flac)|*.flac|Toate fișierele (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>Fișier audio</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>Nu este setat niciun fișier audio.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>Răsfoiește...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Anulează</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Nu se poate crea instanța Windows Media Player.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>Nu se poate crea cheia de registry.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>Nu se poate crea subcheia de registry.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>Nume implicit</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>Același eveniment este deja în coada de redare.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Eroare</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>Interval</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Limbă</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>Lista este plină. Nu mai pot fi adăugate articole.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Nu s-a încărcat lista din registrul Windows.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>Despre (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>Adăugați (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>Ștergeți (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>Ieșire (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>Editați (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>Opreste-te (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>Editați</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Nume</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>Eroare de redare</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Nu se poate reda fișierul audio:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>Nu se poate citi proprietatea jucătorului: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Nu s-a putut sincroniza lista cu registrul Windows.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>Nu se poate porni redarea audio. Asigurați-vă că fișierul poate fi redat de Windows Media Player.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>Aplicația nu a pornit. Eroarea a fost scrisă la:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>Ora de începere</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Ieșire</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>Arată</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>Sunt acceptate numai fișierele WAV, MP3, AAC, M4A sau FLAC.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>Observați</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player nu este disponibil. Activați sau instalați Windows Media Player, apoi porniți din nou această aplicație.</value>
+  </data>
+</root>

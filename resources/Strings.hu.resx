@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>Beütemezi az ismétlődő emlékeztetőket, és lejátssza a kiválasztott hangot, amikor minden emlékeztető esedékes.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Az Idő emlékeztetőről</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>Hozzáadás</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Audio fájlok (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV fájlok (*.wav)|*.wav|MP3 fájlok (*.mp3)|*.mp3|AAC/M4A fájlokat (*.aac;*.m4a)|*.aac;*.m4a|FLAC fájlok (*.flac)|*.flac|Minden fájl (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>Hangfájl</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>Nincs hangfájl beállítva.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>Tallózás...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Mégsem</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Nem lehet létrehozni a Windows Media Player példányt.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>Nem sikerült létrehozni a rendszerleíró kulcsot.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>Nem lehet létrehozni a beállításjegyzék alkulcsát.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>Alapértelmezett név</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>Ugyanez az esemény már a lejátszási sorban van.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Hiba</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>Intervallum</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Nyelv</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>A lista megtelt. Több elem nem adható hozzá.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Nem sikerült betölteni a listát a Windows rendszerleíró adatbázisból.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>Körülbelül (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>Hozzáadás (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>Törölje (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>Kilépés (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>Szerkesztés (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>Állj (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>Szerkesztés</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Név</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>Lejátszási hiba</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Nem lehet lejátszani a következő hangfájlt:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>A lejátszó tulajdonság nem olvasható: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Nem sikerült szinkronizálni a listát a Windows rendszerleíró adatbázisával.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>Nem lehet elindítani a hanglejátszást. Győződjön meg arról, hogy a fájl lejátszható a Windows Media Player segítségével.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>Az alkalmazás elindítása nem sikerült. A hibát ide írták:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>Kezdés időpontja</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Kilépés</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>Megjelenítés</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>Csak a WAV, MP3, AAC, M4A vagy FLAC fájlok támogatottak.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>Megjegyzés</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>A Windows Media Player nem érhető el. Engedélyezze vagy telepítse a Windows Media Playert, majd indítsa újra az alkalmazást.</value>
+  </data>
+</root>

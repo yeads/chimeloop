@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>Takroriy eslatmalarni rejalashtiradi va har bir eslatma vaqti kelganda tanlangan audioni ijro etadi.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Vaqt haqida eslatma</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>Qo'shish</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Audio fayllar (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV fayllari (*.wav)|*.wav|MP3 fayllar (*.mp3)|*.mp3|AAC/M4A fayllari (*.aac;*.m4a)|*.aac;*.m4a|FLAC fayllari (*.flac)|*.flac|Barcha fayllar (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>Audio fayl</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>Hech qanday audio fayl sozlanmagan.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>Ko‘rib chiqish...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Bekor qilish</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Windows Media Player nusxasini yaratib bo'lmadi.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>Roʻyxatga olish kitobi kalitini yaratib boʻlmadi.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>Roʻyxatga olish kitobi pastki kalitini yaratib boʻlmadi.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>Standart nom</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>Xuddi shu hodisa allaqachon ijro navbatida.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Xato</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>Interval</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Til</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>Ro‘yxat to‘la. Boshqa narsalarni qo‘shib bo‘lmaydi.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Ro'yxatni Windows ro'yxatga olish kitobidan yuklab bo'lmadi.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>Haqida (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>Qo'shish (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>Oʻchirish (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>Chiqish (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>Tahrirlash (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>To'xtang (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>Tahrirlash</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Ism</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>Ijro xatosi</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Audio faylni oʻynatib boʻlmadi:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>O‘yinchi xususiyatini o‘qib bo‘lmadi: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Roʻyxatni Windows roʻyxatga olish kitobi bilan sinxronlab boʻlmadi.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>Ovoz tinglashni boshlash imkonsiz. Fayl Windows Media Player tomonidan o'ynatilishiga ishonch hosil qiling.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>Ilova ishga tushmadi. Xato quyidagi manzilga yozilgan:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>Boshlanish vaqti</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Chiqish</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>Ko'rsatish</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>Faqat WAV, MP3, AAC, M4A yoki FLAC fayllari qo'llab-quvvatlanadi.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>Eslatma</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player mavjud emas. Windows Media Player-ni yoqing yoki o'rnating, so'ngra ushbu ilovani qayta ishga tushiring.</value>
+  </data>
+</root>

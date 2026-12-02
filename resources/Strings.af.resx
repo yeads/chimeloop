@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>Skeduleer herhaalde tydherinneringe en speel jou geselekteerde oudio wanneer elke aanmaning verskuldig is.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Oor tydherinnering</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>Voeg by</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Oudiolêers (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV lêers (*.wav)|*.wav|MP3-lêers (*.mp3)|*.mp3|AAC/M4A-lêers (*.aac;*.m4a)|*.aac;*.m4a|FLAC lêers (*.flac)|*.flac|Alle lêers (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>Oudiolêer</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>Geen oudiolêer is gestel nie.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>Blaai deur...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Kanselleer</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Kan nie die Windows Media Player-instansie skep nie.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>Kan nie die registersleutel skep nie.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>Kan nie die registersubsleutel skep nie.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>Versteknaam</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>Dieselfde gebeurtenis is reeds in die terugspeelwaglys.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Fout</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>Interval</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Taal</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>Die lys is vol. Geen meer items kan bygevoeg word nie.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Kon nie die lys vanaf die Windows-register laai nie.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>Oor (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>Voeg by (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>Vee uit (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>Verlaat (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>Wysig (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>Stop (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>Wysig</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Naam</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>Afspeelfout</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Kan nie die oudiolêer speel nie:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>Kan nie speler eiendom lees nie: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Kon nie die lys met die Windows-register sinkroniseer nie.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>Kan nie oudioterugspeel begin nie. Maak seker dat die lêer deur Windows Media Player gespeel kan word.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>Die toepassing kon nie begin nie. Die fout is geskryf na:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>Begin tyd</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Verlaat</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>Wys</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>Slegs WAV-, MP3-, AAC-, M4A- of FLAC-lêers word ondersteun.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>Kennisgewing</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player is nie beskikbaar nie. Aktiveer of installeer Windows Media Player, en begin dan hierdie toepassing weer.</value>
+  </data>
+</root>

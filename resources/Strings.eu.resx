@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>Errepikaturiko denbora-abisuak programatzen ditu eta hautatutako audioa erreproduzitzen du abisu bakoitza amaitzen denean.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Denbora abisari buruz</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>Gehitu</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Audio fitxategiak (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV fitxategiak (*.wav)|*.wav|MP3 fitxategiak (*.mp3)|*.mp3|AAC/M4A fitxategiak (*.aac;*.m4a)|*.aac;*.m4a|FLAC fitxategiak (*.flac)|*.flac|Fitxategi guztiak (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>Audio fitxategia</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>Ez dago audio fitxategirik ezarri.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>Arakatu...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Utzi</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Ezin da sortu Windows Media Player instantzia.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>Ezin da sortu erregistroko gakoa.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>Ezin da sortu erregistroko azpigakoa.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>Izen lehenetsia</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>Gertaera bera erreprodukzio-ilaran dago jada.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Errorea</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>Tartea</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Hizkuntza</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>Zerrenda beteta dago. Ezin da elementu gehiago gehitu.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Ezin izan da zerrenda Windows erregistrotik kargatu.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>Buruz (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>Gehitu (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>Ezabatu (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>Irten (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>Editatu (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>Gelditu (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>Editatu</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Izena</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>Ados</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>Erreprodukzio-errorea</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Ezin da audio-fitxategia erreproduzitu:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>Ezin da irakurri jokalariaren propietatea: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Ezin izan da sinkronizatu zerrenda Windows erregistroarekin.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>Ezin da hasi audioa erreproduzitzen. Ziurtatu fitxategia Windows Media Player-ek erreproduzi dezakeela.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>Aplikazioa ezin izan da abiarazi. Errorea hona idatzi da:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>Hasiera ordua</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Irten</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>Erakutsi</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>WAV, MP3, AAC, M4A edo FLAC fitxategiak soilik onartzen dira.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>Oharra</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player ez dago erabilgarri. Gaitu edo instalatu Windows Media Player, eta abiarazi berriro aplikazio hau.</value>
+  </data>
+</root>

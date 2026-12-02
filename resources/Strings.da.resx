@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>Planlægger gentagne tidspåmindelser og afspiller din valgte lyd, når hver påmindelse er forfalden.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Om Tidspåmindelse</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>Tilføj</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Lydfiler (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV filer (*.wav)|*.wav|MP3-filer (*.mp3)|*.mp3|AAC/M4A filer (*.aac;*.m4a)|*.aac;*.m4a|FLAC filer (*.flac)|*.flac|Alle filer (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>Lydfil</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>Ingen lydfil er indstillet.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>Gennemse...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Annuller</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Kan ikke oprette Windows Media Player-forekomsten.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>Kan ikke oprette registreringsdatabasenøglen.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>Kan ikke oprette undernøglen til registreringsdatabasen.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>Standardnavn</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>Den samme begivenhed er allerede i afspilningskøen.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Fejl</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>Interval</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Sprog</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>Listen er fuld. Der kan ikke tilføjes flere varer.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Kunne ikke indlæse listen fra Windows-registreringsdatabasen.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>Om (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>Tilføj (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>Slet (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>Afslut (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>Rediger (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>Stop (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>Rediger</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Navn</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>Afspilningsfejl</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Kan ikke afspille lydfilen:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>Kan ikke læse spilleregenskab: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Kunne ikke synkronisere listen til Windows-registreringsdatabasen.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>Kan ikke starte lydafspilning. Sørg for, at filen kan afspilles af Windows Media Player.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>Applikationen kunne ikke starte. Fejlen blev skrevet til:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>Starttidspunkt</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Afslut</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>Vis</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>Kun WAV-, MP3-, AAC-, M4A- eller FLAC-filer understøttes.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>Bemærk</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player er ikke tilgængelig. Aktiver eller installer Windows Media Player, og start derefter dette program igen.</value>
+  </data>
+</root>

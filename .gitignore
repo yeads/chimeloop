@@ -1,0 +1,11 @@
+# CMake build trees and local configuration
+/build*/
+/cmake-build-*/
+/CMakeUserPresets.json
+
+# Logs, Python bytecode, and editor swap files
+*.log
+__pycache__/
+*.pyc
+*.swp
+*.swo

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>აწყობს განმეორებით დროის შეხსენებებს და უკრავს თქვენს მიერ არჩეულ აუდიოს, როდესაც ყოველი შეხსენების დროა.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>დროის შეხსენების შესახებ</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>დამატება</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>აუდიო ფაილები (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV ფაილები (*.wav)|*.wav|MP3 ფაილები (*.mp3)|*.mp3|AAC/M4A ფაილები (*.aac;*.m4a)|*.aac;*.m4a|FLAC ფაილები (*.flac)|*.flac|ყველა ფაილი (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>აუდიო ფაილი</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>აუდიო ფაილი არ არის დაყენებული.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>დათვალიერება...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>გაუქმება</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Windows Media Player-ის ინსტანციის შექმნა შეუძლებელია.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>რეესტრის გასაღების შექმნა შეუძლებელია.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>რეესტრის ქვეკლავიშის შექმნა შეუძლებელია.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>ნაგულისხმევი სახელი</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>იგივე მოვლენა უკვე დაკვრის რიგშია.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>შეცდომა</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>ინტერვალი</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>ენა</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>სია სავსეა. მეტი ელემენტის დამატება შეუძლებელია.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>სიის ჩატვირთვა Windows რეესტრიდან ვერ მოხერხდა.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>შესახებ (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>დამატება (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>წაშლა (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>გასვლა (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>რედაქტირება (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>გაჩერდი (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>რედაქტირება</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>სახელი</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>დაკვრის შეცდომა</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>აუდიო ფაილის დაკვრა შეუძლებელია:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>მოთამაშის თვისების წაკითხვა შეუძლებელია: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>სიის სინქრონიზაცია Windows რეესტრთან ვერ მოხერხდა.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>აუდიო დაკვრის დაწყება შეუძლებელია. დარწმუნდით, რომ ფაილის დაკვრა შესაძლებელია Windows Media Player-ით.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>აპლიკაციის დაწყება ვერ მოხერხდა. შეცდომა დაიწერა:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>დაწყების დრო</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>გასვლა</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>ჩვენება</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>მხარდაჭერილია მხოლოდ WAV, MP3, AAC, M4A ან FLAC ფაილები.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>გაფრთხილება</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player არ არის ხელმისაწვდომი. ჩართეთ ან დააინსტალირეთ Windows Media Player, შემდეგ კვლავ გაუშვით ეს აპლიკაცია.</value>
+  </data>
+</root>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>പകർപ്പവകാശം (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>ബന്ധപ്പെടുക: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>ആവർത്തിക്കുന്ന സമയ ഓർമ്മപ്പെടുത്തലുകൾ ഷെഡ്യൂൾ ചെയ്ത് ഓരോ ഓർമ്മപ്പെടുത്തലും എത്തുമ്പോൾ നിങ്ങൾ തിരഞ്ഞെടുത്ത ഓഡിയോ പ്ലേ ചെയ്യുന്നു.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Time Reminder കുറിച്ച്</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>സ്റ്റുഡിയോ: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>ചേർക്കുക</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>ഓഡിയോ ഫയലുകൾ (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV ഫയലുകൾ (*.wav)|*.wav|MP3 ഫയലുകൾ (*.mp3)|*.mp3|AAC/M4A ഫയലുകൾ (*.aac;*.m4a)|*.aac;*.m4a|FLAC ഫയലുകൾ (*.flac)|*.flac|എല്ലാ ഫയലുകളും (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>ഓഡിയോ ഫയൽ</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>ഓഡിയോ ഫയൽ ഒന്നും സജ്ജമാക്കിയിട്ടില്ല.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>ബ്രൗസ്...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>റദ്ദാക്കുക</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Windows Media Player instance സൃഷ്ടിക്കാനായില്ല.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>registry key സൃഷ്ടിക്കാനായില്ല.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>registry subkey സൃഷ്ടിക്കാനായില്ല.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>സ്ഥിരസ്ഥിതി പേര്</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>അതേ ഇവന്റ് ഇതിനകം playback queue ൽ ഉണ്ട്.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>പിശക്</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>ഇടവേള</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>ഭാഷ</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>പട്ടിക നിറഞ്ഞു. കൂടുതൽ ഇനങ്ങൾ ചേർക്കാനാകില്ല.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Windows registry ൽ നിന്ന് പട്ടിക ലോഡ് ചെയ്യാനായില്ല.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>കുറിച്ച് (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>ചേർക്കുക (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>ഇല്ലാതാക്കുക (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>പുറത്തുകടക്കുക (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>തിരുത്തുക (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>നിർത്തുക (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>തിരുത്തുക</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>പേര്</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>ശരി</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>പ്ലേബാക്ക് പിശക്</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>ഓഡിയോ ഫയൽ പ്ലേ ചെയ്യാനായില്ല:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>player property വായിക്കാനായില്ല: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>പട്ടിക Windows registry യിലേക്ക് sync ചെയ്യാനായില്ല.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>ഓഡിയോ പ്ലേബാക്ക് ആരംഭിക്കാനായില്ല. ഫയൽ Windows Media Player ഉപയോഗിച്ച് പ്ലേ ചെയ്യാനാകുമെന്ന് ഉറപ്പാക്കുക.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>അപ്ലിക്കേഷൻ ആരംഭിക്കാനായില്ല. പിശക് ഇവിടെ എഴുതിയിരിക്കുന്നു:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>ആരംഭ സമയം</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>പുറത്തുകടക്കുക</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>കാണിക്കുക</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>WAV, MP3, AAC, M4A അല്ലെങ്കിൽ FLAC ഫയലുകൾ മാത്രമേ പിന്തുണയ്ക്കുന്നുള്ളൂ.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>അറിയിപ്പ്</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player ലഭ്യമല്ല. Windows Media Player പ്രവർത്തനക്ഷമമാക്കുക അല്ലെങ്കിൽ ഇൻസ്റ്റാൾ ചെയ്യുക, തുടർന്ന് ഈ അപ്ലിക്കേഷൻ വീണ്ടും ആരംഭിക്കുക.</value>
+  </data>
+</root>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>दोहोरिएको समय रिमाइन्डरहरू तालिका बनाउँछ र प्रत्येक रिमाइन्डर बाँकी हुँदा तपाईंको चयन गरिएको अडियो प्ले गर्दछ।</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>समय रिमाइन्डर बारे</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>थप्नुहोस्</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>अडियो फाइलहरू (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV फाइलहरू (*.wav)|*.wav|MP3 फाइलहरू (*.mp3)|*.mp3|AAC/M4A फाइलहरू (*.aac;*.m4a)|*.aac;*.m4a|FLAC फाइलहरू (*.flac)|*.flac|सबै फाइलहरू (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>अडियो फाइल</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>कुनै अडियो फाइल सेट गरिएको छैन।</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>ब्राउज गर्नुहोस्...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>रद्द गर्नुहोस्</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Windows Media Player उदाहरण सिर्जना गर्न असमर्थ।</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>रजिस्ट्री कुञ्जी सिर्जना गर्न असमर्थ।</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>रजिस्ट्री उपकुञ्जी सिर्जना गर्न असमर्थ।</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>पूर्वनिर्धारित नाम</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>उही घटना पहिले नै प्लेब्याक कतारमा छ।</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>त्रुटि</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>अन्तराल</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>भाषा</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>सूची भरिएको छ। थप वस्तुहरू थप्न सकिँदैन।</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>विन्डोज रजिस्ट्रीबाट सूची लोड गर्न असफल भयो।&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>बारे (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>थप्नुहोस् (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>मेट्नुहोस् (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>बाहिर निस्कनुहोस् (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>सम्पादन गर्नुहोस् (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>रोक्नुहोस् (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>सम्पादन गर्नुहोस्</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>नाम</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>ठीक छ</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>प्लेब्याक त्रुटि</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>अडियो फाइल प्ले गर्न असमर्थ:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>खेलाडी गुण पढ्न असमर्थ: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>विन्डोज रजिस्ट्रीमा सूची सिंक गर्न असफल भयो।&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>अडियो प्लेब्याक सुरु गर्न असमर्थ। सुनिश्चित गर्नुहोस् कि फाइल Windows Media Player द्वारा प्ले गर्न सकिन्छ।</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>अनुप्रयोग सुरु गर्न असफल भयो। त्रुटि लेखिएको थियो:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>सुरु समय</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>बाहिर निस्कनुहोस्</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>देखाउनुहोस्</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>केवल WAV, MP3, AAC, M4A, वा FLAC फाइलहरू समर्थित छन्।</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>सूचना</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player उपलब्ध छैन। Windows Media Player सक्षम वा स्थापना गर्नुहोस्, त्यसपछि यो अनुप्रयोग फेरि सुरु गर्नुहोस्।</value>
+  </data>
+</root>

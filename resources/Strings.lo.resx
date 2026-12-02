@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>ກຳນົດເວລາການເຕືອນເວລາຊ້ຳໆ ແລະຫຼິ້ນສຽງທີ່ທ່ານເລືອກເມື່ອການເຕືອນແຕ່ລະອັນຄົບກຳນົດ.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>ກ່ຽວກັບການເຕືອນເວລາ</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>ເພີ່ມ</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>ໄຟລ໌ສຽງ (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|ໄຟລ໌ WAV (*.wav)|*.wav|ໄຟລ໌ MP3 (*.mp3)|*.mp3|ໄຟລ໌ AAC/M4A (*.aac;*.m4a)|*.aac;*.m4a|ໄຟລ໌ FLAC (*.flac)|*.flac|ໄຟລ໌ທັງໝົດ (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>ໄຟລ໌ສຽງ</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>ບໍ່ມີໄຟລ໌ສຽງຖືກຕັ້ງ.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>ຊອກຫາ...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>ຍົກເລີກ</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>ບໍ່ສາມາດສ້າງຕົວຢ່າງ Windows Media Player ໄດ້.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>ບໍ່ສາມາດສ້າງລະຫັດທະບຽນໄດ້.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>ບໍ່ສາມາດສ້າງລະຫັດຍ່ອຍຂອງທະບຽນໄດ້.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>ຊື່ເລີ່ມຕົ້ນ</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>ເຫດການດຽວກັນຢູ່ໃນຄິວຫຼິ້ນແລ້ວ.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>ຜິດພາດ</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>ໄລຍະຫ່າງ</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>ພາສາ</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>ບັນຊີລາຍຊື່ເຕັມ. ບໍ່ສາມາດເພີ່ມລາຍການເພີ່ມເຕີມໄດ້.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>ລົ້ມເຫລວໃນການໂຫລດລາຍຊື່ຈາກລີຈິດຊີຂອງ Windows.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>ກ່ຽວກັບ (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>ເພີ່ມ (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>ລຶບ (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>ອອກໄປ (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>ແກ້ໄຂ (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>ຢຸດ (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>ແກ້ໄຂ</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>ຊື່</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>ຕົກລົງ</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>ການຫຼິ້ນຜິດພາດ</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>ບໍ່ສາມາດຫຼິ້ນໄຟລ໌ສຽງໄດ້:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>ບໍ່ສາມາດອ່ານຄຸນສົມບັດຂອງຜູ້ຫຼິ້ນໄດ້: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>ລົ້ມເຫລວໃນການຊິງຄ໌ລາຍຊື່ໄປຍັງລີຈິດຊີຂອງ Windows.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>ບໍ່ສາມາດເລີ່ມການຫຼິ້ນສຽງໄດ້. ໃຫ້ແນ່ໃຈວ່າໄຟລ໌ສາມາດຫຼິ້ນໄດ້ໂດຍ Windows Media Player.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>ແອັບພລິເຄຊັນລົ້ມເຫລວໃນການເລີ່ມຕົ້ນ. ຂໍ້ຜິດພາດຖືກຂຽນໄປທີ່:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>ເວລາເລີ່ມຕົ້ນ</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>ອອກໄປ</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>ສະແດງ</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>ຮອງຮັບພຽງແຕ່ໄຟລ໌ WAV, MP3, AAC, M4A, ຫຼື FLAC.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>ແຈ້ງການ</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player ບໍ່ສາມາດໃຊ້ໄດ້. ເປີດໃຊ້ງານ ຫຼືຕິດຕັ້ງ Windows Media Player, ຈາກນັ້ນເລີ່ມແອັບພລິເຄຊັນນີ້ອີກຄັ້ງ.</value>
+  </data>
+</root>

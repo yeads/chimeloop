@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 Your Company</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>جهة الاتصال: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>يجدول تذكيرات وقت متكررة ويشغل الصوت الذي حددته عند حلول موعد كل تذكير.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>حول منبه الوقت</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>الاستوديو: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>إضافة</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Audio files (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV files (*.wav)|*.wav|MP3 files (*.mp3)|*.mp3|AAC/M4A files (*.aac;*.m4a)|*.aac;*.m4a|FLAC files (*.flac)|*.flac|All files (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>ملف صوتي</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>لم يتم تعيين ملف صوتي.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>استعراض...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>تعذر إنشاء Windows Media Player.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>تعذر إنشاء مفتاح السجل.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>تعذر إنشاء مفتاح السجل الفرعي.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>الاسم الافتراضي</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>الحدث نفسه موجود بالفعل في قائمة التشغيل.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>خطأ</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>الفاصل الزمني</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>اللغة</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>القائمة ممتلئة. لا يمكن إضافة المزيد من العناصر.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>فشل تحميل القائمة من سجل Windows.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>حول (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>إضافة (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>حذف (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>خروج (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>تحرير (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>إيقاف (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>تحرير</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>الاسم</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>موافق</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>خطأ في التشغيل</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>تعذر تشغيل ملف الصوت:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>تعذر قراءة خاصية المشغل: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>فشلت مزامنة القائمة مع سجل Windows.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>تعذر بدء تشغيل الصوت. تأكد من أن Windows Media Player يستطيع تشغيل الملف.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>فشل بدء التطبيق. تمت كتابة الخطأ إلى:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>وقت البدء</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>خروج</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>إظهار</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>يتم دعم ملفات WAV أو MP3 أو AAC أو M4A أو FLAC فقط.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>تنبيه</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player غير متوفر. قم بتمكينه أو تثبيته، ثم ابدأ هذا التطبيق مرة أخرى.</value>
+  </data>
+</root>

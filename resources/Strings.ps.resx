@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Contact: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>د تکرار وخت یادونه مهالویش کوي او ستاسو ټاکل شوي آډیو غږوي کله چې هر یادداشت ټاکل کیږي.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>د وخت یادونه په اړه</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>اضافه کړئ</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>آډیو فایلونه (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|د WAV فایلونه (*.wav)|*.wav|د MP3 فایلونه (*.mp3)|*.mp3|AAC/M4A فایلونه (*.aac;*.m4a)|*.aac;*.m4a|د FLAC فایلونه (*.flac)|*.flac|ټول فایلونه (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>د آډیو فایل</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>هیڅ آډیو فایل ندی ټاکل شوی.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>لټون...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>لغوه کړئ</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>د وینډوز میډیا پلیر مثال رامینځته کولو توان نلري.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>د راجسټری کیلي جوړولو توان نلري.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>د راجسټری فرعي کیلي جوړولو توان نلري.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>اصلي نوم</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>ورته پیښه لا دمخه د پلے بیک کتار کې ده.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>تېروتنه</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>وقفه</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>ژبه</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>لیست ډک دی. نور توکي نشي اضافه کیدی.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>د وینډوز راجسټری څخه لیست پورته کولو کې پاتې راغلی.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>په اړه (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>اضافه کړئ (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>ړنګول (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>وتل (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>سمون (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>ودریږي (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>سمون</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>نوم</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>سمه ده</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>د پلې بیک تېروتنه</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>د آډیو فایل چلولو توان نلري:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>د لوبغاړي ملکیت لوستلو توان نلري: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>د وینډوز راجسټری سره د لیست ترکیب کولو کې پاتې راغلی.&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>د آډیو پلے بیک پیل کولو توان نلري. ډاډ ترلاسه کړئ چې فایل د وینډوز میډیا پلیر لخوا پلی کیدی شي.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>غوښتنلیک په پیل کولو کې پاتې راغلی. تېروتنه دې ته لیکل شوې وه:&#xD;&#xA;{0}&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>د پیل وخت</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>وتل</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>ښودل</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>یوازې WAV، MP3، AAC، M4A، یا FLAC فایلونه ملاتړ کیږي.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>خبرتیا</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>د وینډوز میډیا پلیر شتون نلري. د وینډوز میډیا پلیر فعال یا نصب کړئ، بیا دا اپلیکیشن بیا پیل کړئ.</value>
+  </data>
+</root>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 Your Company</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>聯絡方式: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>排程重複的時間提醒，並在每個提醒到期時播放您選取的音訊。</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>關於 鳴時提醒</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>工作室: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>新增</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>音訊檔案 (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV 檔案 (*.wav)|*.wav|MP3 檔案 (*.mp3)|*.mp3|AAC/M4A 檔案 (*.aac;*.m4a)|*.aac;*.m4a|FLAC 檔案 (*.flac)|*.flac|所有檔案 (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>音訊檔案</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>尚未設定音訊檔案。</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>選擇...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>無法建立 Windows Media Player 播放器。</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>無法建立登錄機碼。</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>無法建立登錄子機碼。</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>預設名稱</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>相同事件已在播放佇列中。</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>錯誤</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>間隔時間</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>語言</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>清單已滿，無法繼續新增。</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>從 Windows 登錄讀取清單失敗。&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>關於(&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>新增(&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>刪除(&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>結束(&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>修改(&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>停止(&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>修改</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>名稱</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>確定</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>播放錯誤</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>無法播放音訊檔案：&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>無法讀取播放器屬性：{0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>同步到 Windows 登錄失敗。&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>無法開始播放音訊，請確認檔案可由 Windows Media Player 播放。</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>程式啟動失敗，錯誤已寫入：&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>起始時間</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>結束</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>顯示</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>僅支援 WAV、MP3、AAC、M4A 或 FLAC 檔案。</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>提示</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player 無法使用。請啟用或安裝 Windows Media Player，然後重新啟動此應用程式。</value>
+  </data>
+</root>

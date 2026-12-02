@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>பதிப்புரிமை (C) 2026 WANWUO Studio</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>தொடர்பு: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>மீண்டும் வரும் நேர நினைவூட்டல்களை திட்டமிட்டு, ஒவ்வொரு நினைவூட்டலும் வரும்போது நீங்கள் தேர்ந்தெடுத்த ஒலியை இயக்கும்.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Time Reminder பற்றி</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>ஸ்டுடியோ: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>சேர்</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>ஒலி கோப்புகள் (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV கோப்புகள் (*.wav)|*.wav|MP3 கோப்புகள் (*.mp3)|*.mp3|AAC/M4A கோப்புகள் (*.aac;*.m4a)|*.aac;*.m4a|FLAC கோப்புகள் (*.flac)|*.flac|அனைத்து கோப்புகள் (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>ஒலி கோப்பு</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>ஒலி கோப்பு எதுவும் அமைக்கப்படவில்லை.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>உலாவு...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>ரத்து செய்</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Windows Media Player instance ஐ உருவாக்க முடியவில்லை.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>registry key ஐ உருவாக்க முடியவில்லை.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>registry subkey ஐ உருவாக்க முடியவில்லை.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>இயல்புப் பெயர்</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>அதே நிகழ்வு ஏற்கனவே playback queue இல் உள்ளது.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>பிழை</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>இடைவெளி</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>மொழி</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>பட்டியல் நிரம்பியுள்ளது. மேலும் உருப்படிகளைச் சேர்க்க முடியாது.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Windows registry இலிருந்து பட்டியலை ஏற்ற முடியவில்லை.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>பற்றி (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>சேர் (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>நீக்கு (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>வெளியேறு (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>திருத்து (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>நிறுத்து (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>திருத்து</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>பெயர்</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>சரி</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>இயக்க பிழை</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>ஒலி கோப்பை இயக்க முடியவில்லை:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>player property ஐ படிக்க முடியவில்லை: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>பட்டியலை Windows registry உடன் sync செய்ய முடியவில்லை.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>ஒலி இயக்கத்தை தொடங்க முடியவில்லை. கோப்பு Windows Media Player மூலம் இயக்கப்படுமா என்பதை உறுதிசெய்யவும்.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>பயன்பாடு தொடங்க முடியவில்லை. பிழை இங்கே எழுதப்பட்டது:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>தொடக்க நேரம்</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>வெளியேறு</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>காட்டு</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>WAV, MP3, AAC, M4A அல்லது FLAC கோப்புகள் மட்டுமே ஆதரிக்கப்படுகின்றன.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>அறிவிப்பு</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player கிடைக்கவில்லை. Windows Media Player ஐ இயக்கு அல்லது நிறுவு, பின்னர் இந்த பயன்பாட்டை மீண்டும் தொடங்கு.</value>
+  </data>
+</root>

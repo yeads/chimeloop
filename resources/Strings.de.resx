@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutCopyright" xml:space="preserve">
+    <value>Copyright (C) 2026 Your Company</value>
+  </data>
+  <data name="AboutContact" xml:space="preserve">
+    <value>Kontakt: mstx@wozip.com</value>
+  </data>
+  <data name="AboutDescription" xml:space="preserve">
+    <value>Plant wiederkehrende Zeiterinnerungen und spielt die ausgewählte Audiodatei ab, sobald eine Erinnerung fällig ist.</value>
+  </data>
+  <data name="AboutDialogTitle" xml:space="preserve">
+    <value>Info zu Zeiterinnerung</value>
+  </data>
+  <data name="AboutProduct" xml:space="preserve">
+    <value>chimeloop v1.0</value>
+  </data>
+  <data name="AboutStudio" xml:space="preserve">
+    <value>Studio: WANWUO Studio</value>
+  </data>
+  <data name="AddDialogTitle" xml:space="preserve">
+    <value>Hinzufugen</value>
+  </data>
+  <data name="AppName" xml:space="preserve">
+    <value>chimeloop</value>
+  </data>
+  <data name="AudioFileFilter" xml:space="preserve">
+    <value>Audio files (*.wav;*.mp3;*.aac;*.m4a;*.flac)|*.wav;*.mp3;*.aac;*.m4a;*.flac|WAV files (*.wav)|*.wav|MP3 files (*.mp3)|*.mp3|AAC/M4A files (*.aac;*.m4a)|*.aac;*.m4a|FLAC files (*.flac)|*.flac|All files (*.*)|*.*</value>
+  </data>
+  <data name="AudioFileLabel" xml:space="preserve">
+    <value>Audiodatei</value>
+  </data>
+  <data name="AudioNotSet" xml:space="preserve">
+    <value>Es ist keine Audiodatei festgelegt.</value>
+  </data>
+  <data name="BrowseButton" xml:space="preserve">
+    <value>Durchsuchen...</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="CreatePlayerFailed" xml:space="preserve">
+    <value>Windows Media Player-Instanz kann nicht erstellt werden.</value>
+  </data>
+  <data name="CreateRegistryKeyFailed" xml:space="preserve">
+    <value>Registrierungsschlussel kann nicht erstellt werden.</value>
+  </data>
+  <data name="CreateRegistrySubkeyFailed" xml:space="preserve">
+    <value>Registrierungsunterschlussel kann nicht erstellt werden.</value>
+  </data>
+  <data name="DefaultItemName" xml:space="preserve">
+    <value>Standardname</value>
+  </data>
+  <data name="DuplicatePlaybackItem" xml:space="preserve">
+    <value>Dasselbe Ereignis befindet sich bereits in der Wiedergabewarteschlange.</value>
+  </data>
+  <data name="ErrorTitle" xml:space="preserve">
+    <value>Fehler</value>
+  </data>
+  <data name="IntervalLabel" xml:space="preserve">
+    <value>Intervall</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Sprache</value>
+  </data>
+  <data name="ListFullMessage" xml:space="preserve">
+    <value>Die Liste ist voll. Es konnen keine weiteren Elemente hinzugefugt werden.</value>
+  </data>
+  <data name="LoadSettingsFailed" xml:space="preserve">
+    <value>Die Liste konnte nicht aus der Windows-Registrierung geladen werden.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="MainAboutButton" xml:space="preserve">
+    <value>Info (&amp;O)</value>
+  </data>
+  <data name="MainAddButton" xml:space="preserve">
+    <value>Hinzufugen (&amp;A)</value>
+  </data>
+  <data name="MainDeleteButton" xml:space="preserve">
+    <value>Loschen (&amp;D)</value>
+  </data>
+  <data name="MainExitButton" xml:space="preserve">
+    <value>Beenden (&amp;Q)</value>
+  </data>
+  <data name="MainModifyButton" xml:space="preserve">
+    <value>Bearbeiten (&amp;M)</value>
+  </data>
+  <data name="MainStopButton" xml:space="preserve">
+    <value>Stopp (&amp;S)</value>
+  </data>
+  <data name="ModifyDialogTitle" xml:space="preserve">
+    <value>Bearbeiten</value>
+  </data>
+  <data name="NameLabel" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="PlaybackErrorTitle" xml:space="preserve">
+    <value>Wiedergabefehler</value>
+  </data>
+  <data name="PlaybackFailed" xml:space="preserve">
+    <value>Audiodatei kann nicht wiedergegeben werden:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="ReadPlayerPropertyFailed" xml:space="preserve">
+    <value>Player-Eigenschaft kann nicht gelesen werden: {0}</value>
+  </data>
+  <data name="SaveSettingsFailed" xml:space="preserve">
+    <value>Die Liste konnte nicht mit der Windows-Registrierung synchronisiert werden.&#xD;&#xA;&#xD;&#xA;{0}</value>
+  </data>
+  <data name="StartPlaybackFailed" xml:space="preserve">
+    <value>Audiowiedergabe kann nicht gestartet werden. Stellen Sie sicher, dass die Datei mit Windows Media Player abgespielt werden kann.</value>
+  </data>
+  <data name="StartupFailed" xml:space="preserve">
+    <value>Die Anwendung konnte nicht gestartet werden. Der Fehler wurde geschrieben nach:&#xD;&#xA;{0}&#xD;&#xA;&#xD;&#xA;{1}</value>
+  </data>
+  <data name="StartTimeLabel" xml:space="preserve">
+    <value>Startzeit</value>
+  </data>
+  <data name="TrayExit" xml:space="preserve">
+    <value>Beenden</value>
+  </data>
+  <data name="TrayShow" xml:space="preserve">
+    <value>Anzeigen</value>
+  </data>
+  <data name="UnsupportedAudioFile" xml:space="preserve">
+    <value>Nur WAV-, MP3-, AAC-, M4A- oder FLAC-Dateien werden unterstutzt.</value>
+  </data>
+  <data name="WarningTitle" xml:space="preserve">
+    <value>Hinweis</value>
+  </data>
+  <data name="WindowsMediaPlayerUnavailable" xml:space="preserve">
+    <value>Windows Media Player ist nicht verfügbar. Aktivieren oder installieren Sie Windows Media Player und starten Sie diese Anwendung erneut.</value>
+  </data>
+</root>
